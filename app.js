@@ -70,6 +70,17 @@ if (stickyCta && formTarget) {
   )).observe(formTarget);
 }
 
+// ---- reveal escalonado: en rejillas, cada tarjeta entra con un pequeño retraso
+['.models', '.icon-grid', '.testi-grid', '.gal-3', '.spec-strip', '.plantas', '.stats', '.proj-2col'].forEach(sel =>
+  document.querySelectorAll(sel).forEach(grid => {
+    grid.classList.remove('rv');
+    [...grid.children].forEach((c, i) => {
+      c.classList.add('rv');
+      c.style.transitionDelay = (i % 4) * 90 + 'ms';
+    });
+  })
+);
+
 // ---- reveal on scroll
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
