@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /gracias-olympus.html
+Disallow: /gracias-venados.html
+
+Sitemap: https://smac.proyecta.com.mx/sitemap.xml
