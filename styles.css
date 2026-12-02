@@ -68,11 +68,11 @@ h1,h2,h3,h4,.serif{font-family:var(--display);font-weight:500;line-height:1.04;l
 .acc-gold{--accent-ink:#7d6532;--accent:#a98c4b;--accent-hi:#e0c27f}
 .acc-teal{--accent-ink:#1f7480;--accent:#2f9daa;--accent-hi:#8fd6dc}
 
-/* acento de titular: etiqueta inclinada (sin itálicas) */
+/* acento de titular: color de acento (sin itálicas); en los heros, texto plano */
 em,i{font-style:normal}
 em.acc{color:var(--accent-ink)}
 .dark em.acc,.smac-blue em.acc{color:var(--accent-hi)}
-.hero em.acc{display:inline-block;color:#fff;background:var(--accent);border-radius:.16em;padding:.02em .16em .1em;margin:.04em 0 0 -.04em;transform:rotate(-2deg)}
+.hero em.acc{color:inherit}
 
 /* ---------- nav flotante en cápsula ---------- */
 .nav{position:fixed;inset:0 0 auto 0;z-index:100;pointer-events:none}
